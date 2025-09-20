@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pillow
+pdf2image
+opencv-python-headless
+easyocr
+ultralytics
+numpy
